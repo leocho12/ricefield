@@ -1,7 +1,0 @@
-[1816:14200:0416/175148.601:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[1816:14200:0416/175148.698:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[1816:13780:0416/175148.714:ERROR:external_registry_loader_win.cc(158)] File C:\Program Files (x86)\Internet Download Manager\IDMGCExt.crx for key Software\Google\Chrome\Extensions\ngpampappnmepgilojfohadhhmbhlaek does not exist or is not readable.
-[39420:45508:0416/175152.485:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-246B02555A28E489446D81534B5E872F will be ignored
-[49928:38492:0416/175247.946:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-27B3AE4545558F98C484BB0FF137C88F will be ignored
-[1816:14200:0416/194725.588:ERROR:device_event_log_impl.cc(196)] [19:47:25.579] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: 요소가 없습니다. (0x490)
-[1816:14200:0416/195309.098:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
