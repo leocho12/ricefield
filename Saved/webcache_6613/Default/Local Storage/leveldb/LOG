@@ -1,3 +1,5 @@
-2026/05/25-21:59:37.966 5e0c Reusing MANIFEST E:\git_hub\ricefield\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/05/25-21:59:37.971 5e0c Recovering log #22
-2026/05/25-21:59:37.975 5e0c Reusing old log E:\git_hub\ricefield\Saved\webcache_6613\Default\Local Storage\leveldb/000022.log 
+2026/06/18-23:23:20.124 bbfc Reusing MANIFEST E:\git_hub\ricefield\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/18-23:23:20.135 bbfc Recovering log #25
+2026/06/18-23:23:20.139 bbfc Reusing old log E:\git_hub\ricefield\Saved\webcache_6613\Default\Local Storage\leveldb/000025.log 
+2026/06/18-23:38:24.266 ee8 Level-0 table #28: started
+2026/06/18-23:38:24.275 ee8 Level-0 table #28: 68079 bytes OK
